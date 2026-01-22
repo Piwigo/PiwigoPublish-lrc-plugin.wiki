@@ -68,7 +68,7 @@ These steps may be performed when configuring a new Publish Service.
 - Clones structure and images from another Publish Service into this one.  
 - **Cannot be re-run** in the same publish service
 - Works differently depending on whether the source service is Piwigo-connected and which host it uses.
-- See [[Clone Publish Service|CloneService.md]] for details.  
+- See [[Clone Publish Service|CloneService]] for details.  
 
 ### 4. Create Special Collections
 
