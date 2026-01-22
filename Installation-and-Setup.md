@@ -1,13 +1,5 @@
 # Installation and Initial Setup
 
-## Downloading the Plugin
-
-Download the latest release from:
-
-- GitHub Releases: *(link)*
-
-The plugin is distributed as a `.lrplugin` bundle (or a `.zip` containing one).
-
 ## Installing the Plugin
 
 1. Open **Lightroom Classic**
@@ -54,7 +46,7 @@ These steps may be performed when configuring a new Publish Service.
 - **Can be re-run**
 - Album descriptions are imported.  
 - **Note:** Photos are **not** downloaded from Piwigo, nor are existing catalog photos automatically added.
-- See [Managing Albums and Album Sets](LrcPiwigoAlbums.md)
+- See [[Managing Albums and Album Sets|LrcPiwigoAlbums.md]]
 
 
 ### 2. Check and Link Existing Collections to Piwigo Structure
@@ -66,7 +58,7 @@ These steps may be performed when configuring a new Publish Service.
 - Creates missing Piwigo albums and corrects incorrect links.  
 - Useful for collections created with tools like **jb Collection Tools**.  
 - ⚠️ Photos in such collections **are not linked to existing Piwigo photos**. The first time Publishing is run, duplicates of exisiting imaages on Piwigo may be created.
-- See [Managing Albums and Album Sets](LrcPiwigoAlbums.md)
+- See [[Managing Albums and Album Sets|LrcPiwigoAlbums.md]]
 
 
 ### 3. Clone Existing Publish Service
@@ -76,13 +68,13 @@ These steps may be performed when configuring a new Publish Service.
 - Clones structure and images from another Publish Service into this one.  
 - **Cannot be re-run** in the same publish service
 - Works differently depending on whether the source service is Piwigo-connected and which host it uses.
-- See [Clone Publish Service](CloneService.md) for details.  
+- See [[Clone Publish Service|CloneService.md]] for details.  
 
 ### 4. Create Special Collections
 
 - Allows photos to be published to albums containing sub-albums.  
 - **Can be re-run** 
-- See [Special Collections Notes](LrcPiwigoAlbums.md)
+- See [[Special Collections Notes|LrcPiwigoAlbums.md]]
 
 ---
 ## 🛠 Service Configuration
@@ -106,7 +98,7 @@ These steps may be performed when configuring a new Publish Service.
 
 - Use `{{token}}` placeholders in *title* and *description*.  
 - Supports all metadata from `photo:getFormattedMetadata` and `photo:getRawMetadata`.
-- [Full Details](tokenisedMetadata.md)
+- [[Full Details|tokenisedMetadata.md]]
 
 ### 6. Keyword Settings
 
@@ -124,7 +116,7 @@ These steps may be performed when configuring a new Publish Service.
 
 #### Synchronise Album Descriptions
 - Ticking this option enables the synchronisaton of album descriptions between Lightroom and Piwigo.
-- [Full details](albumsettings.md)
+- [[Full details|albumsettings.md]]
 
 #### Synchronise comments as part of a Publish Process
 #### Only include Published Photos
@@ -136,8 +128,8 @@ These steps may be performed when configuring a new Publish Service.
 
 #### Comments
 - Comments can be synchronised betwween Piwigo and Lightroom
-- [Full details](imagecomments.md)
+- [[Full details|imagecomments]]
 
 
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]

@@ -49,4 +49,4 @@ The Lightroom loggin function encodes Windows logs as UTF-16LE and need to be op
 * Download images from Piwigo to local drive
 
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]

@@ -13,4 +13,4 @@ I developed this plugin to allow me to continue publishing to Piwigo from LrC, a
 [Min Idzelis with his Immich Plugin](https://github.com/midzelis/mi.Immich.Publisher)
 
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]

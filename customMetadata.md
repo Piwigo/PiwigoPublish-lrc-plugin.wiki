@@ -39,4 +39,4 @@ For reference - eg for inclusion in other custom metadata tag sets, the followin
 | Upload Time | String | `fiona.boston.PiwigoPublish.pwUploadTime` |
 
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]

@@ -54,4 +54,4 @@ To address this, the plugin provides optional settings that modify the comment s
 - This option is only available when **Synchronise comments as part of a Publish Process** is enabled. If that option is disabled, this setting has no effect.
 
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]

@@ -49,7 +49,7 @@ The plugin can:
   - see [Special Collections](#special-collections) below
 - **Rename Albums, and manage descriptions and privacy settings**
   - Right-click on an album and select Edit Piwigo Album
-  - [Full details](albumsettings.md)
+  - [[Full details|albumsettings]]
 - **Re-parent albums**
   - Drag and drop Published Collections or Collection Sets to a new parent.
 - **Delete albums**
@@ -126,5 +126,6 @@ The **Create Special Collections** routine may be run at any time:
 - Existing Special Collections are left unchanged.
 - Special Collections are created for any Published Collection Sets added since the last run of this option.
 - See also [Special Collections](#special-collections)
+
 ---
-[⬆ Back to Home](home.md)
+[[⬆ Back to Home|home]]
