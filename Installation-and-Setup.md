@@ -46,7 +46,7 @@ These steps may be performed when configuring a new Publish Service.
 - **Can be re-run**
 - Album descriptions are imported.  
 - **Note:** Photos are **not** downloaded from Piwigo, nor are existing catalog photos automatically added.
-- See [[Managing Albums and Album Sets|LrcPiwigoAlbums.md]]
+- See [[Managing Albums and Album Sets|LrcPiwigoAlbums]]
 
 
 ### 2. Check and Link Existing Collections to Piwigo Structure
@@ -58,7 +58,7 @@ These steps may be performed when configuring a new Publish Service.
 - Creates missing Piwigo albums and corrects incorrect links.  
 - Useful for collections created with tools like **jb Collection Tools**.  
 - ⚠️ Photos in such collections **are not linked to existing Piwigo photos**. The first time Publishing is run, duplicates of exisiting imaages on Piwigo may be created.
-- See [[Managing Albums and Album Sets|LrcPiwigoAlbums.md]]
+- See [[Managing Albums and Album Sets|LrcPiwigoAlbums]]
 
 
 ### 3. Clone Existing Publish Service
@@ -74,7 +74,7 @@ These steps may be performed when configuring a new Publish Service.
 
 - Allows photos to be published to albums containing sub-albums.  
 - **Can be re-run** 
-- See [[Special Collections Notes|LrcPiwigoAlbums.md]]
+- See [[Special Collections Notes|LrcPiwigoAlbums]]
 
 ---
 ## 🛠 Service Configuration
@@ -98,7 +98,7 @@ These steps may be performed when configuring a new Publish Service.
 
 - Use `{{token}}` placeholders in *title* and *description*.  
 - Supports all metadata from `photo:getFormattedMetadata` and `photo:getRawMetadata`.
-- [[Full Details|tokenisedMetadata.md]]
+- [[Full Details|tokenisedMetadata]]
 
 ### 6. Keyword Settings
 
@@ -116,11 +116,11 @@ These steps may be performed when configuring a new Publish Service.
 
 #### Synchronise Album Descriptions
 - Ticking this option enables the synchronisaton of album descriptions between Lightroom and Piwigo.
-- [[Full details|albumsettings.md]]
+- [[Full details|albumsettings]]
 
 #### Synchronise comments as part of a Publish Process
 #### Only include Published Photos
-- Full details of the comments synchronisation mechanism can be [seen here](Comments.md)
+- Full details of the comments synchronisation mechanism can be [[seen here|Comments]]
 
 
 
