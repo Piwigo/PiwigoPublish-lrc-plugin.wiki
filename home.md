@@ -8,7 +8,7 @@ This is the documentation for the **Piwigo Publish Plugin**, a Lightroom Classic
 - [[Plugin Overview|Overview]]
 - [[Installation and Setup|Installation-and-Setup]]
 - [[Development Notes and Roadmap|Dev-Roadmap]]
-- [[Credits|credits]]
+
 ## Quick Links
 
 - [GitHub Repository](https://github.com/Piwigo/PiwigoPublish-lrc-plugin)
