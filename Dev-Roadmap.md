@@ -14,13 +14,14 @@ If you see similar errors please check image sizes prior to raising an issue.
 
 ### Logging
 
-The Lightroom loggin function encodes Windows logs as UTF-16LE and need to be opened with UTF-16 encoding. Unfortunately the default windows notepada fails to detect this encoding and whilst the file opens it isn't readable. Other editors such as Notepad++ or VS Code have options to open files encoded as UTF-16LE.
+The Lightroom logging function encodes Windows logs as UTF-16LE and needs to be opened with UTF-16 encoding. Unfortunately the default Windows notepad fails to detect this encoding and whilst the file opens it isn't readable. Other editors such as Notepad++ or VS Code have options to open files encoded as UTF-16LE.
 
 ---
 ## Roadmap
 
 ### The following functionality is under development:
 
+* Option to check photographs on the Piwigo host and remove those that aren't present in the publish service
 * Support for Piwigo's photograph->album association so a single copy of a photograph can appear in multiple albums rather than separate copies for each album
 * Per album custom settings - allowing image sizes and other settings to be set at album level, overriding the global Publish Manager settings
 * Localisation for different languages
