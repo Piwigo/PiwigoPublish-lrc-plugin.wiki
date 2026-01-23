@@ -46,7 +46,7 @@ These steps may be performed when configuring a new Publish Service.
 - **Can be re-run**
 - Album descriptions are imported.  
 - **Note:** Photos are **not** downloaded from Piwigo, nor are existing catalog photos automatically added.
-- See [[Managing Albums and Album Sets|LrcPiwigoAlbums]]
+- See [[Managing Albums and Album Sets|Album-Management]]
 
 ### 2. Check and Link Existing Collections to Piwigo Structure
 
@@ -57,7 +57,7 @@ These steps may be performed when configuring a new Publish Service.
 - Creates missing Piwigo albums and corrects incorrect links.  
 - Useful for collections created with tools like **jb Collection Tools**.  
 - ⚠️ Photos in such collections **are not linked to existing Piwigo photos**. The first time Publishing is run, duplicates of exisiting imaages on Piwigo may be created.
-- See [[Managing Albums and Album Sets|LrcPiwigoAlbums]]
+- See [[Managing Albums and Album Sets|Album-Management]]
 
 
 ### 3. Clone Existing Publish Service
@@ -73,7 +73,7 @@ These steps may be performed when configuring a new Publish Service.
 
 - Allows photos to be published to albums containing sub-albums.  
 - **Can be re-run** 
-- See [[Special Collections Notes|LrcPiwigoAlbums]]
+- See [[Special Collections Notes|Album-Management]]
 
 ---
 ## 🛠 Service Configuration
