@@ -48,7 +48,6 @@ These steps may be performed when configuring a new Publish Service.
 - **Note:** Photos are **not** downloaded from Piwigo, nor are existing catalog photos automatically added.
 - See [[Managing Albums and Album Sets|LrcPiwigoAlbums]]
 
-
 ### 2. Check and Link Existing Collections to Piwigo Structure
 
 > **Important:** Ensures local collections match the Piwigo host structure.

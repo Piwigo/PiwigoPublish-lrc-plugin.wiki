@@ -16,6 +16,7 @@ This option clones the structure and images from an existing Publish Service int
 ### 1. Piwigo-connected service (same Piwigo Host)
 - A complete clone is possible, retaining all connections to Piwigo. This option could be used for example to clone a Piwigo Publish service using a different plugin whilst retaining all the links to Piwigo.  
 - Collection Sets, Collections, Smart Collections, and associated images will be cloned.  
+- **Important** If the collection being cloned contains smart collections, then a 'dummy' publish has to be run on the newly created versions of those collections. This is the only way (so far) that I have found to populate the smart collection properly so that the links to Piwigo can be added. The dummy publish does not send any images to Piwigo but for large smart collections this process may take a significant time.
 - No new Piwigo albums are created (they should already exist on the host).  
 - Existing links to Piwigo are retained.  
 - Afterward, run Publish activities as normal.
