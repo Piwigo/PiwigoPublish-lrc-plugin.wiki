@@ -2,12 +2,13 @@
 
 ## Installing the Plugin
 
-1. Open **Lightroom Classic**
-2. Go to **File → Plug-in Manager**
-3. Click **Add**
-4. Select the `.lrplugin` folder
-5. Ensure the plugin status shows **Enabled**
-6. Select required logging options
+1. Download the `.lrplugin` folder from the GitHub repository
+2. Open **Lightroom Classic**
+3. Go to **File → Plug-in Manager**
+4. Click **Add**
+5. Select the `.lrplugin` folder
+6. Ensure the plugin status shows **Enabled**
+7. Select required logging options
 
 ## Registering the Publish Service
 
@@ -16,7 +17,7 @@ After installation:
 1. Open the **Library** module
 2. Locate **Publish Services** in the left panel
 3. Click **Add** under Publish Services
-4. Select **Piwigo**
+4. Select **Piwigo Publisher**
 5. Configure the initial connection settings
 
 ## Initial Connection Setup
