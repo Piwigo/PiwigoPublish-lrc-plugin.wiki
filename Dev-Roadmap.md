@@ -54,4 +54,4 @@ I am investigating whether there is something else causing this but I suspect so
 If you see similar errors please check image sizes prior to raising an issue.
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]

@@ -14,7 +14,7 @@ The plugin provides:
 - Upload of image files and metadata
 - Mapping between Lightroom collections and Piwigo albums
 - Synchronisation of photograph metadata - titles, captions, and keywords
-- A [[Custom Metadata|customMetadata]] panel showing the latest publishing information
+- A [[Custom Metadata|Custom-Metadata]] panel showing the latest publishing information
 
 ## Supported Platforms
 
@@ -38,4 +38,4 @@ The plugin has been tested against the following Piwigo versions, all running on
 - Piwigo 16.2.0
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]

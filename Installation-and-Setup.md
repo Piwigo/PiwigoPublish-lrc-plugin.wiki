@@ -67,7 +67,7 @@ These steps may be performed when configuring a new Publish Service.
 - Clones structure and images from another Publish Service into this one.  
 - **Cannot be re-run** in the same publish service
 - Works differently depending on whether the source service is Piwigo-connected and which host it uses.
-- See [[Clone Publish Service|CloneService]] for details.  
+- See [[Clone Publish Service|Clone-Service]] for details.  
 
 ### 4. Create Special Collections
 
@@ -97,7 +97,7 @@ These steps may be performed when configuring a new Publish Service.
 
 - Use `{{token}}` placeholders in *title* and *description*.  
 - Supports all metadata from `photo:getFormattedMetadata` and `photo:getRawMetadata`.
-- [[Full Details|tokenisedMetadata]]
+- [[Full Details|Tokenised-Metadata]]
 
 ### 6. Keyword Settings
 
@@ -115,7 +115,7 @@ These steps may be performed when configuring a new Publish Service.
 
 #### Synchronise Album Descriptions
 - Ticking this option enables the synchronisaton of album descriptions between Lightroom and Piwigo.
-- [[Full details|albumsettings]]
+- [[Full details|Album-Settings]]
 
 #### Synchronise comments as part of a Publish Process
 #### Only include Published Photos
@@ -131,4 +131,4 @@ These steps may be performed when configuring a new Publish Service.
 
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]

@@ -32,7 +32,7 @@ The plugin can:
 - Import an existing **Piwigo album structure** into **Lightroom Classic (LrC)**. 
   - If a Piwigo album contains **sub-albums**, a corresponding **Published Collection Set** is created in the LrC **Publish Service**.
   - If a Piwigo album contains **only photographs** (that is, no sub-albums), or is empty, a **Published Collection** is created in the LrC Publish Service.  
-- Create Special Collections to overcome the LrC constraint that prevents Published Collection Sets from containing photographs.
+- Create [Special Collections](#special-collections) to overcome the LrC constraint that prevents Published Collection Sets from containing photographs.
 - Link an existing published collection sets and published collections structure to a Piwigo host, creating any missing Piwigo albums and creating necessary links between the two.
 
 -  manage the Piwigo album structure directly from Lightroom Classic:
@@ -49,7 +49,7 @@ The plugin can:
   - see [Special Collections](#special-collections) below
 - **Rename Albums, and manage descriptions and privacy settings**
   - Right-click on an album and select Edit Piwigo Album
-  - [[Full details|albumsettings]]
+  - [[Full details|Album-Settings]]
 - **Re-parent albums**
   - Drag and drop Published Collections or Collection Sets to a new parent.
 - **Delete albums**
@@ -128,4 +128,4 @@ The **Create Special Collections** routine may be run at any time:
 - See also [Special Collections](#special-collections)
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]

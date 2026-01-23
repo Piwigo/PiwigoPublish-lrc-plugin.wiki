@@ -27,5 +27,5 @@
   - This can be done directly on the Piwigo host, or by editing each sub album in the Publish Service - **Note** as stated above, sub albums may not show the correct status unless the Import Albums option was re-run, but as long as the album settings are saved with the Private flag unchecked then the status will be set to public on the Piwigo host.
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]
 

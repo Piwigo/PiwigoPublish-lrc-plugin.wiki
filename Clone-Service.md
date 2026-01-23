@@ -36,4 +36,4 @@ This option clones the structure and images from an existing Publish Service int
 - Afterward, run Publish activities as normal.
 
 ---
-[[⬆ Back to Home|home]]
+[[⬆ Back to Home|Home]]
