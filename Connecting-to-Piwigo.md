@@ -15,15 +15,16 @@ Store the secret somewhere safe, such as a password manager.
 
 ## 2. Enter the key in Lightroom
 
-1. In Lightroom Classic, open the **Publish Services** panel and open the settings for your Piwigo publish service (or create one). **TODO:** exact steps and field names.
-2. Enter the address of your Piwigo site. **TODO:** whether the protocol (`https://`) is needed.
-3. In the API key field, enter the **ID and secret joined by a colon**, with no spaces:
+1. In Lightroom Classic, open the **Publish Services** panel and open the settings for your Piwigo publish service (or create one).
+2. Enter the address of your Piwigo site in the Piwigo Host field. A sanity check is carried out to ensure the full path including http / https has been entered. You will see a dialog box pop up if any changes are made by the sanity checker.
+3. Enter your user name in the Username field.
+4. In the API key field, enter the **ID and secret joined by a colon**, with no spaces:
 
    ```
    <ID>:<secret>
    ```
 
-4. Save or connect. The plugin checks the connection and your Piwigo version.
+5. Save or connect. The plugin checks the connection and your Piwigo version.
 
 ## If the connection fails
 
