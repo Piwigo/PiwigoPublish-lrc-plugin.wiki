@@ -6,12 +6,12 @@ You need Piwigo **16.5.0 or later**. The plugin checks this when it connects.
 
 ## 1. Create an API key in Piwigo
 
-1. Log in to your Piwigo site with the account the plugin should use. **TODO:** confirm which account types work.
-2. Open your user profile and find the API keys section. **TODO:** exact menu path in Piwigo 16.5.
-3. Create a new key and give it a recognisable name, such as "Lightroom".
-4. Piwigo gives you two values: a key **ID** and a **secret**. Copy both.
+1. Log in to your Piwigo site with the account the plugin should use. This account must have webmaster permissions.
+2. Open your user profile and find the API keys section.
+3. Create a new API key and give it a recognisable name, such as "Lightroom". You also need to set a Duration at this stage - the API key will cease to work beyond this date and a new one must be created.
+4. Piwigo gives you two values: a key **ID** and a **secret**. Copy both - you will not be able to see these details again once the Generate API Key window is closed.
 
-Store the secret somewhere safe, such as a password manager. **TODO:** note whether Piwigo shows the secret only once.
+Store the secret somewhere safe, such as a password manager.
 
 ## 2. Enter the key in Lightroom
 

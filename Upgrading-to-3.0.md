@@ -20,7 +20,7 @@ Version 3.0.0 changes how the plugin signs in to Piwigo. Everything else works t
 
 Downgrading to a 2.x release is possible. Install the older plugin version as described in [Installation and Setup](Installation-and-Setup). Version 2.x signs in with your Piwigo username and password, so you will need to enter those again. 
 
-Version 3.0.x of the plugin is functionally the same as the version 2.0.x releases and switching between them is possible. New functionality will only be developed for the v3.x stream and so overtime reverting will become more difficult.
+Version 3.0.x of the plugin is functionally the same as the version 2.0.x releases and switching between them is possible. New functionality will only be developed for the v3.x stream and as these are released over time reverting will become more difficult.
 
 ## Need help?
 
