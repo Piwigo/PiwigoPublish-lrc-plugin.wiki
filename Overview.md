@@ -29,7 +29,7 @@ The plugin has been developed and tested using the following environments:
 
 ### Piwigo
 
-The plugin has been tested against the following Piwigo versions, all running on the latest Ubuntu Server LTS release;
+The plugin has been tested against the following Piwigo versions:
 
 - Piwigo 16.5.x
 
