@@ -22,20 +22,18 @@ The plugin has been developed and tested using the following environments:
 
 ### Lightroom Classic
 
-- **Lightroom Classic 15.0.1**
-- **Lightroom Classic 15.1**
-  - on Apple macOS Tahoe 26.1 (Apple silicon)
+- **Lightroom Classic 16.x**
+- **Lightroom Classic 15.x**
 - **Lightroom Classic 14.1**
   - on Windows 11 Pro running under Parallels on an Apple ARM-based processor
 
 ### Piwigo
 
-The plugin has been tested against the following Piwigo versions, all running on **Ubuntu 22.04.5 LTS**:
+The plugin has been tested against the following Piwigo versions, all running on the latest Ubuntu Server LTS release;
 
-- Piwigo 15.7.0
-- Piwigo 16.0.0
-- Piwigo 16.1.0
-- Piwigo 16.2.0
+- Piwigo 16.5.x
+
+Earlier versions of Piwigo do not work with version 3.x of this plugin and version 2.x should be used.
 
 ---
 [[⬆ Back to Home|Home]]
