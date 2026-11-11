@@ -52,6 +52,3 @@ To address this, the plugin provides optional settings that modify the comment s
 - When enabled, only the photographs actually published during the current publish operation have their comments synchronised.
 - When disabled, comments for **all photographs** in the published collection are synchronised during a publish operation.
 - This option is only available when **Synchronise comments as part of a Publish Process** is enabled. If that option is disabled, this setting has no effect.
-
----
-[[⬆ Back to Home|Home]]

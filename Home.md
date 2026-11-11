@@ -1,18 +1,26 @@
 # Piwigo Publish Plugin for Lightroom Classic
 
-This is the documentation for the **Piwigo Publish Plugin**, a Lightroom Classic plugin that integrates Piwigo photo galleries directly into Lightroom’s Publish Services workflow.
+Publish photos from **Lightroom Classic** straight to your **Piwigo** gallery. The plugin adds a Publish Service to Lightroom that talks to Piwigo through its REST API, so you can organise, edit and republish your photos without leaving Lightroom.
 
+**Current version: 3.0.0** (requires Piwigo 16.5.0 or later)
 
-## Contents
+## Start here
 
-- [[Plugin Overview|Overview]]
-- [[Installation and Setup|Installation-and-Setup]]
-- [[Development Notes and Roadmap|Dev-Roadmap]]
+- **New to the plugin?** [Installation and Setup](Installation-and-Setup), then [Connecting to Piwigo](Connecting-to-Piwigo)
+- **Upgrading from 2.x?** [Upgrading to 3.0](Upgrading-to-3.0). Version 3.0 uses an API key instead of a username and password.
+- **Something not working?** [Troubleshooting](Troubleshooting)
 
-## Quick Links
+## Using the plugin
 
-- [GitHub Repository](https://github.com/Piwigo/PiwigoPublish-lrc-plugin)
-- [Issue Tracker](https://github.com/Piwigo/PiwigoPublish-lrc-plugin/issues)
-- [Release Notes / Changelog](https://github.com/Piwigo/PiwigoPublish-lrc-plugin/blob/main/CHANGELOG.md)
+- [Overview](Overview)
+- [Album Management](Album-Management) and [Album Settings](Album-Settings)
+- [Clone Service](Clone-Service)
+- [Custom Metadata](Custom-Metadata) and [Tokenised Metadata](Tokenised-Metadata)
+- [Comments](Comments)
 
----
+## Project links
+
+- [GitHub repository](https://github.com/Piwigo/PiwigoPublish-lrc-plugin)
+- [Report an issue](https://github.com/Piwigo/PiwigoPublish-lrc-plugin/issues)
+- [Release notes and changelog](https://github.com/Piwigo/PiwigoPublish-lrc-plugin/blob/main/CHANGELOG.md)
+- [Development Notes and Roadmap](Dev-Roadmap)

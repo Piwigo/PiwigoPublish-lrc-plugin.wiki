@@ -131,4 +131,4 @@ The plugin supports tokenised metadata for use in photograph **title** and **des
 </details>
 
 ---
-[[⬆ Back to Home|Home]]
+[⬆ Back to Home](Home.md)

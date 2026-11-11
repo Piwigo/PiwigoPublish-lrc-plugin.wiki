@@ -1,135 +1,30 @@
-# Installation and Initial Setup
+# Installation and Setup
 
-## Installing the Plugin
+The plugin is installed in **Lightroom Classic**, not on your Piwigo server.
 
-1. Download the `.lrplugin` folder from the GitHub repository
-2. Open **Lightroom Classic**
-3. Go to **File → Plug-in Manager**
-4. Click **Add**
-5. Select the `.lrplugin` folder
-6. Ensure the plugin status shows **Enabled**
-7. Select required logging options
+## Requirements
 
-## Registering the Publish Service
+| | Requirement |
+|---|---|
+| Lightroom | Lightroom Classic. **TODO:** minimum supported version |
+| Piwigo | **16.5.0 or later** (checked by the plugin when you connect) |
+| Piwigo account | A Piwigo user able to create an API key and manage the albums you want to publish to. **TODO:** confirm the minimum permission level needed |
 
-After installation:
+## Install the plugin
 
-1. Open the **Library** module
-2. Locate **Publish Services** in the left panel
-3. Click **Add** under Publish Services
-4. Select **Piwigo Publisher**
-5. Configure the initial connection settings
+1. Download the latest release from the [GitHub releases page](https://github.com/Piwigo/PiwigoPublish-lrc-plugin/releases) and unzip it. **TODO:** confirm the download and file name.
+2. Copy the `piwigoPublish.lrplugin` folder somewhere permanent, not your Downloads folder. Lightroom needs the folder to stay where it is.
+   - macOS example: `~/Library/Application Support/Adobe/Lightroom/Modules/`
+   - Windows: any permanent folder you choose. **TODO:** suggest a standard location.
+3. In Lightroom Classic, choose **File > Plug-in Manager**.
+4. Click **Add**, select the `piwigoPublish.lrplugin` folder, then click **Done**.
 
-## Initial Connection Setup
+The plugin should now appear in the Plug-in Manager as enabled. **TODO:** confirm the name shown.
 
-Typical first-time configuration includes:
+## Next step
 
-- Piwigo server URL
-- Authentication (username/password)
-  - if the user has 2FA enabled then authentication currently requires the following workaround:
-    - **Username:** Enter the API key ID (starting with `pkid-…`)
-    - **Password:** Enter the secret associated with the API key
-  - the user must have **webmaster** permissions for the plugin to operate
+Connect the plugin to your Piwigo site: [Connecting to Piwigo](Connecting-to-Piwigo).
 
-**Important** Once the initial connection has been made then Publish Service **must** be saved before any further configuratation is performed.
+## Updating the plugin
 
----
-
-### Piwigo Publish Service Configuration and Settings
-
-These steps may be performed when configuring a new Publish Service.
-
-### 1. Import Albums
-
-> **Info:** Creates a local representation of your Piwigo albums without downloading photos.
-
-- **Published Collection Sets** and **Published Collections** are created in the **Publish Services** panel to match albums and sub-albums in Piwigo.
-- **Can be re-run**
-- Album descriptions are imported.  
-- **Note:** Photos are **not** downloaded from Piwigo, nor are existing catalog photos automatically added.
-- See [[Managing Albums and Album Sets|Album-Management]]
-
-### 2. Check and Link Existing Collections to Piwigo Structure
-
-> **Important:** Ensures local collections match the Piwigo host structure.
-
-- Compares local LrC Published Collections with Piwigo albums.
-- **Can be re-run**
-- Creates missing Piwigo albums and corrects incorrect links.  
-- Useful for collections created with tools like **jb Collection Tools**.  
-- ⚠️ Photos in such collections **are not linked to existing Piwigo photos**. The first time Publishing is run, duplicates of exisiting imaages on Piwigo may be created.
-- See [[Managing Albums and Album Sets|Album-Management]]
-
-
-### 3. Clone Existing Publish Service
-
-> **Tip:** Quickly replicate another service’s structure and images.
-
-- Clones structure and images from another Publish Service into this one.  
-- **Cannot be re-run** in the same publish service
-- Works differently depending on whether the source service is Piwigo-connected and which host it uses.
-- See [[Clone Publish Service|Clone-Service]] for details.  
-
-### 4. Create Special Collections
-
-- Allows photos to be published to albums containing sub-albums.  
-- **Can be re-run** 
-- See [[Special Collections Notes|Album-Management]]
-
----
-## 🛠 Service Configuration
-
-
-### 5. Metadata Settings
-
-- Metadata and keywords exported to Piwigo regardless of EXIF/IPTC content.  
-- Export methods:  
-  - **Publish**  
-  - **Library ▸ Plug-in Extras** (metadata-only)  
-- Fields populated:  
-  - `author` ← **Creator**  
-  - `date_creation` ← **Capture Date / Original Date / Created Date** or file creation date if missing  
-  - `title` ← **Title**  (see Tokenised Metadata below)
-  - `description` ← **Caption** (see Tokenised Metadata below)
-
----
-
-#### Tokenised Metadata
-
-- Use `{{token}}` placeholders in *title* and *description*.  
-- Supports all metadata from `photo:getFormattedMetadata` and `photo:getRawMetadata`.
-- [[Full Details|Tokenised-Metadata]]
-
-### 6. Keyword Settings
-
-- Respects **Include on Export**.  
-- Options: **Include Full Keyword Hierarchy**, **Include Keyword Synonyms**.  
-- Automatically creates missing keywords in Piwigo.  
-- Keywords on Lightroom vs Piwigo
-  - Piwigo keywords are **case-insensitive** and **accents are ignored**.  
-  - e.g., `"This Is A Keyword"` = `"this is a keyword"`
-  - and `"Hérémence"` = `"Heremence"`
-
----
-
-### 7. Other Settings
-
-#### Synchronise Album Descriptions
-- Ticking this option enables the synchronisaton of album descriptions between Lightroom and Piwigo.
-- [[Full details|Album-Settings]]
-
-#### Synchronise comments as part of a Publish Process
-#### Only include Published Photos
-- Full details of the comments synchronisation mechanism can be [[seen here|Comments]]
-
-
-
-#### Private
-
-#### Comments
-- Comments can be synchronised betwween Piwigo and Lightroom
-- [[Full details|imagecomments]]
-
-
----
-[[⬆ Back to Home|Home]]
+Replace the old `piwigoPublish.lrplugin` folder with the new one in the same location, then reload the plugin in the Plug-in Manager (or restart Lightroom). Upgrading from 2.x? Read [Upgrading to 3.0](Upgrading-to-3.0) first.
