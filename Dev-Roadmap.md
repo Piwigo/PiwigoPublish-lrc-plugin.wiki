@@ -1,32 +1,34 @@
 # Development Notes and Roadmap
 
----
-
-
----
 ## Roadmap
 
 ### The following functionality is under development:
 
 * Option to check photographs on the Piwigo host and remove those that aren't present in the publish service
-* Localisation for different languages
+
 
 ### The following functionality is planned:
 
+from issue #72
+* Assoicate Images - link images on Piwigo and in Lightroom Catalog by matching various metadata
+* Import images from Piwigo to published collection - images on Piwigo but not in Lightroom will be imported to Lightroom and linked via Publish Service
+
+from issue #73
+* manage piwigo privacy levels within plugin https://doc.piwigo.org/managing-users/privacy-levels/
+* 
+
 * Metadata Check - check metadata on Piwigo matches Lrc (Title, Caption, GPS, Creator)
-* User Interface Improvements
 
-  * Create single panel providing more details of photograph(s) in the current selection, with buttons to replace the separate menu items for:
+* Add Special Collection to existing Collection Set **(new option)**
 
-    * Add Special Collection to existing Collection Set **(new option)**
+* Localisation for different languages
   
 * Logging Improvements
   * set logging on windows to UTF-8
   * revise error logging to provide more relevant information
 
-### The following functionality is under consideration:
 
-* Download images from Piwigo to local drive
+
 
 ---
 
