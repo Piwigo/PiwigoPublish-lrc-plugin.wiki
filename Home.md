@@ -13,6 +13,8 @@ Publish photos from **Lightroom Classic** straight to your **Piwigo** gallery. T
 ## Using the plugin
 
 - [Overview](Overview)
+- [Installation and Setup](Installation-and-Setup)
+- [Configuration and Settings](Publish-Service-Configuration-and-Settings)
 - [Album Management](Album-Management) and [Album Settings](Album-Settings)
 - [Clone Service](Clone-Service)
 - [Custom Metadata](Custom-Metadata) and [Tokenised Metadata](Tokenised-Metadata)
