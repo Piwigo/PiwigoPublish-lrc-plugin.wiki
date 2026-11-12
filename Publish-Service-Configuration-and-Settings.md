@@ -18,7 +18,9 @@ File: `Publish-Service-Configuration-and-Settings.md`
 2. [Import existing album structure from Piwigo](Import-Albums) 
 3. TODO
 
-### Buttons
+### Publish Serivce Setup
+
+[Service Set up Options](./img/pwp-service-setup.png)
 
 | Button | What it does | Page |
 |---|---|---|
