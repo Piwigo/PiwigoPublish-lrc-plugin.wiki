@@ -20,7 +20,7 @@ File: `Publish-Service-Configuration-and-Settings.md`
 
 ### Publish Serivce Setup
 
-[Service Set up Options](./img/pwp-service-setup.png)
+![Service Set up Options](./img/pwp-service-setup.png)
 
 | Button | What it does | Page |
 |---|---|---|
