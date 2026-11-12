@@ -20,16 +20,18 @@ File: `Publish-Service-Configuration-and-Settings.md`
 
 ### Publish Serivce Setup
 
+The group of six buttons immediately under the connection details help set the publish service up.
+
 ![Service Set up Options](./img/pwp-service-setup.png)
 
-| Button | What it does | Page |
+| Button | What it does |
 |---|---|---|
-| Import Albums | TODO | [Import Albums](Import-Albums) |
-| Check and Link Piwigo Structure | TODO | [Check and Link Piwigo Structure](Check-and-Link-Piwigo-Structure) |
-| Clone Existing Publish Service | TODO | [Clone Service](Clone-Service) |
-| Create Special Collections | TODO | [Special Collections](Special-Collections) |
-| Album Summary | TODO | [Album Summary](Album-Summary) |
-| Server Info | TODO | [Server Info](Server-Info) |
+| [Import Albums](Import-Albums)  | Import album structure from Piwigo |
+| [Check and Link Piwigo Structure](Check-and-Link-Piwigo-Structure)  | Check Piwigo against local collection structure and fix errors | 
+| [Clone Service](Clone-Service)| Clone the structure and contents of an existing publish service |  
+| [Special Collections](Special-Collections) | Create special collections |
+| [Album Summary](Album-Summary) | Display summary of current collection structure |  |
+| [Server Info](Server-Info)  | Display details of the Piwigo host |
 
 ### Settings sections
 
