@@ -13,9 +13,9 @@ File: `Publish-Service-Configuration-and-Settings.md`
 
 **Intro:** TODO: where the panel is (below the connection details) and how it relates to [Connecting to Piwigo](Connecting-to-Piwigo)
 
-**Recommended order for a new setup:** TODO: confirm order
-1. Connect to Piwigo
-2. TODO
+**Recommended order for a new setup:** 
+1. [Connect to Piwigo](Connecting-to-Piwigo)
+2. [Import existing album structure from Piwigo](Import-Albums) 
 3. TODO
 
 ### Buttons
