@@ -25,7 +25,7 @@ The group of six buttons immediately under the connection details help set the p
 ![Service Set up Options](./img/pwp-service-setup.png)
 
 | Button | What it does |
-|---|---|---|
+|---|---|
 | [Import Albums](Import-Albums)  | Import album structure from Piwigo |
 | [Check and Link Piwigo Structure](Check-and-Link-Piwigo-Structure)  | Check Piwigo against local collection structure and fix errors | 
 | [Clone Service](Clone-Service)| Clone the structure and contents of an existing publish service |  
@@ -33,15 +33,14 @@ The group of six buttons immediately under the connection details help set the p
 | [Album Summary](Album-Summary) | Display summary of current collection structure |  |
 | [Server Info](Server-Info)  | Display details of the Piwigo host |
 
-### Settings sections
+### Settings Sections
 
-| Section | What it controls | Page |
-|---|---|---|
-| Metadata Settings | TODO | [Metadata Settings](Metadata-Settings) |
-| Keyword Settings | TODO | [Keyword Settings](Keyword-Settings) |
-| Keyword Filtering Settings | TODO | [Keyword Filtering Settings](Keyword-Filtering-Settings) |
-| Album Association and Per Album Export Settings | TODO | [Album Association and Per-Album Settings](Album-Association-and-Per-Album-Settings) |
-| Other Settings | TODO | [Other Settings](Other-Settings) |
+| Section | What it controls |
+|---|---|
+| [Metadata Settings](Metadata-Settings) | Configure metadata sent to Piwigo with the image|
+| [Keyword Settings](Keyword-Settings) | Configure keywords sent to Piwigo with the image |
+| [Album Association and Per-Album Settings](Album-Association-and-Per-Album-Settings)  | Configure Album Association and custom export settings |
+| [Other Settings](Other-Settings) | Configure other settings |
 
 ---
 
