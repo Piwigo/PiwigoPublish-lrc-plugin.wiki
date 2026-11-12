@@ -30,7 +30,7 @@ The group of six buttons immediately under the connection details help set the p
 | [Check and Link Piwigo Structure](Check-and-Link-Piwigo-Structure)  | Check Piwigo against local collection structure and fix errors | 
 | [Clone Service](Clone-Service)| Clone the structure and contents of an existing publish service |  
 | [Special Collections](Special-Collections) | Create special collections |
-| [Album Summary](Album-Summary) | Display summary of current collection structure |  |
+| [Album Summary](Album-Summary) | Display summary of current collection structure |
 | [Server Info](Server-Info)  | Display details of the Piwigo host |
 
 ### Settings Sections
