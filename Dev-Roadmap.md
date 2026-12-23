@@ -15,14 +15,12 @@ from issue #72
 
 from issue #73
 * manage piwigo privacy levels within plugin https://doc.piwigo.org/managing-users/privacy-levels/
-* 
+*
 
 * Metadata Check - check metadata on Piwigo matches Lrc (Title, Caption, GPS, Creator)
 
-* Add Special Collection to existing Collection Set **(new option)**
-
 * Localisation for different languages
-  
+
 * Logging Improvements
   * set logging on windows to UTF-8
   * revise error logging to provide more relevant information
@@ -41,7 +39,7 @@ The Lightroom logging function encodes Windows logs as UTF-16LE and needs to be 
 ### Imagick Graphics Library
 The plugin was initially developed against a Piwigo instance using the GD image library. Switching to imagick revealed an issue in that imagick was unable to process as particlarly big image I was using during testing (it was a hugh panorama at approx 24000x4000 pixels, and no resizing was active in the Publishing Manager). With imagick active, and Admin->Configuration->Options->Photo Sizes->Resize after upload checked, the upload process crashed - fixing the crash revealed an error "piwigo External ImageMagick Corrupt imagearray ()". If the Resize after upload was unchecked the error didn't appear but the image was corrupt and not viewable in Piwigo even though a successful upload was reported back to the plugin.
 
-Enabling Resize to Fit in the LrC Publish Manger (I set resize to max of 4k x 4k) stopped this error appearing. 
+Enabling Resize to Fit in the LrC Publish Manger (I set resize to max of 4k x 4k) stopped this error appearing.
 
 I am investigating whether there is something else causing this but I suspect some imagick memory limits were being exceed by the huge image.
 

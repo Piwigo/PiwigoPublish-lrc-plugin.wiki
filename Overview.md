@@ -25,6 +25,8 @@ The plugin has been developed and tested using the following environments:
 - **Lightroom Classic 16.x**
 - **Lightroom Classic 15.x**
 - **Lightroom Classic 14.1**
+
+  - on macOS 26.* and 27.* on Apple silicon
   - on Windows 11 Pro running under Parallels on an Apple ARM-based processor
 
 ### Piwigo

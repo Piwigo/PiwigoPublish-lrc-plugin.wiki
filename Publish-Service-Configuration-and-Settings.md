@@ -37,7 +37,7 @@ The group of six buttons immediately under the connection details help set the p
 
 | Section | What it controls |
 |---|---|
-| [Metadata Settings](Metadata-Settings) | Configure metadata sent to Piwigo with the image|
+| [Tokenised Metadata](Metadata-Settings) | Configure tokenised metadata sent to Piwigo with the image|
 | [Keyword Settings](Keyword-Settings) | Configure keywords sent to Piwigo with the image |
 | [Album Association and Per-Album Settings](Album-Association-and-Per-Album-Settings)  | Configure Album Association and custom export settings |
 | [Other Settings](Other-Settings) | Configure other settings |
